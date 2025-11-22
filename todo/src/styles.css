@@ -1,0 +1,58 @@
+:root{
+  --bg: #f4f7fb;
+  --card: #fff;
+  --accent: #4f46e5;
+  --muted: #6b7280;
+}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:#111827;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding:48px 16px;
+}
+.app-container{
+  width:100%;
+  max-width:640px;
+  background:var(--card);
+  border-radius:12px;
+  padding:24px;
+  box-shadow:0 6px 20px rgba(16,24,40,0.08);
+}
+.app-container h1{margin:0 0 12px}
+.todo-input{display:flex;gap:8px;margin-bottom:16px}
+.todo-input input{flex:1;padding:10px;border-radius:8px;border:1px solid #e5e7eb}
+.todo-input button{background:var(--accent);color:#fff;border:none;padding:0 12px;border-radius:8px}
+.todo-list{list-style:none;padding:0;margin:0}
+.todo-item{display:flex;align-items:center;gap:12px;padding:10px;border-radius:8px;border:1px solid #f3f4f6;margin-bottom:8px}
+.todo-item .text{flex:1}
+.todo-item.done .text{text-decoration:line-through;color:var(--muted)}
+.todo-item .actions button{margin-left:8px}
+.empty{color:var(--muted);padding:12px}
+.edit-input{padding:8px;border-radius:6px;border:1px solid #e5e7eb}
+.title-row{display:flex;gap:12px;align-items:center}
+.due{color:var(--muted);font-size:0.85rem}
+.subtasks{margin-top:8px}
+.subtask-input{display:flex;gap:8px;margin-top:8px}
+.subtask-input input{flex:1;padding:6px;border-radius:6px;border:1px solid #e5e7eb}
+.subtask-list{list-style:none;padding-left:0;margin-top:8px}
+.subtask{display:flex;align-items:center;gap:8px;padding:6px;border-radius:6px;border:1px solid #f3f4f6;margin-bottom:6px}
+.subtask .text{flex:1}
+.subtask.done .text{text-decoration:line-through;color:var(--muted)}
+.edit-row{display:flex;gap:8px;align-items:center}
+.edit-actions button{margin-left:8px}
+
+/* Alignment fixes: ensure checkbox and text are vertically centered */
+.todo-item .main{display:flex;align-items:center;gap:12px}
+.todo-item input[type="checkbox"]{width:18px;height:18px;margin:0;flex:0 0 auto}
+.todo-item .content{flex:1;display:flex;flex-direction:column}
+.todo-item .title-row{align-items:center}
+
+/* Subtask alignment */
+.subtask input[type="checkbox"]{width:16px;height:16px;margin:0;flex:0 0 auto}
+.subtask .text{flex:1}
+
